@@ -1,0 +1,21 @@
+{
+  "name": "portfolio-api",
+  "version": "1.0.0",
+  "description": "Personal portfolio API for profiles and their skills",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "Beknur Syzdyk",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
